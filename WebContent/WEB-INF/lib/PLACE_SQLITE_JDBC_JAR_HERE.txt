@@ -1,0 +1,7 @@
+Drop sqlite-jdbc-3.2.7.jar (or any sqlite-jdbc-3.x version) into this directory.
+
+Recommended download:
+  https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/
+
+Once the jar is in this folder, Eclipse will pick it up as part of the
+deployment assembly automatically.

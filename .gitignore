@@ -1,0 +1,28 @@
+# ===== Build / IDE =====
+build/
+bin/
+target/
+*.class
+.classpath
+.project
+.settings/
+.factorypath
+.apt_generated/
+.tomcatplugin
+
+# ===== IntelliJ =====
+.idea/
+*.iml
+*.iws
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Runtime data (SQLite DB created on first run) =====
+WebContent/WEB-INF/grocery.db
+*.db-journal
+
+# ===== Logs / OS =====
+*.log
+.DS_Store
+Thumbs.db
